@@ -177,3 +177,17 @@ analyzed for this educational portfolio project.
 
 Original records: 541,909
 Cleaned records: 392,692
+
+## Live Application
+
+[Launch RetailIQ Dashboard](https://retailiq-ecommerce-analytics.streamlit.app)
+
+RetailIQ is an interactive E-Commerce Intelligence Platform
+featuring sales analytics, geographic analysis, RFM customer
+segmentation, dynamic filters, and downloadable reports.
+
+![Deployment](https://img.shields.io/badge/Deployment-Live-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.14-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Power BI](https://img.shields.io/badge/PowerBI-Analytics-yellow)
+![SQL](https://img.shields.io/badge/SQL-SQLite-blue)
