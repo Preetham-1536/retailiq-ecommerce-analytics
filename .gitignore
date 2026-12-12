@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Original datasets and database
+data/*.xlsx
+data/*.zip
+data/*.db
+
+# Backup files
+app_backup.py
+
+# Temporary files
+*.tmp
+~$*
+
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
+
+# System files
+Thumbs.db
+.DS_Store
