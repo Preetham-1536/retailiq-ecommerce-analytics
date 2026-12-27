@@ -1,0 +1,2 @@
+@echo off
+"C:\Program Files\Python314\python.exe" "C:\Users\HP\Desktop\e-commerce\Ecommerce_Analytics\market_data\google_trends_test.py" >> "C:\Users\HP\Desktop\e-commerce\Ecommerce_Analytics\market_data\update_log.txt" 2>&1

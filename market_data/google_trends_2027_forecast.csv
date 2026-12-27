@@ -1,0 +1,1561 @@
+date,product,forecast_search_interest
+2027-01-03,smartphone,2.71
+2027-01-10,smartphone,2.7
+2027-01-17,smartphone,2.68
+2027-01-24,smartphone,2.67
+2027-01-31,smartphone,2.66
+2027-02-07,smartphone,2.65
+2027-02-14,smartphone,2.64
+2027-02-21,smartphone,2.63
+2027-02-28,smartphone,2.62
+2027-03-07,smartphone,2.61
+2027-03-14,smartphone,2.59
+2027-03-21,smartphone,2.58
+2027-03-28,smartphone,2.57
+2027-04-04,smartphone,2.56
+2027-04-11,smartphone,2.55
+2027-04-18,smartphone,2.54
+2027-04-25,smartphone,2.53
+2027-05-02,smartphone,2.51
+2027-05-09,smartphone,2.5
+2027-05-16,smartphone,2.49
+2027-05-23,smartphone,2.48
+2027-05-30,smartphone,2.47
+2027-06-06,smartphone,2.46
+2027-06-13,smartphone,2.45
+2027-06-20,smartphone,2.44
+2027-06-27,smartphone,2.42
+2027-07-04,smartphone,2.41
+2027-07-11,smartphone,2.4
+2027-07-18,smartphone,2.39
+2027-07-25,smartphone,2.38
+2027-08-01,smartphone,2.37
+2027-08-08,smartphone,2.36
+2027-08-15,smartphone,2.34
+2027-08-22,smartphone,2.33
+2027-08-29,smartphone,2.32
+2027-09-05,smartphone,2.31
+2027-09-12,smartphone,2.3
+2027-09-19,smartphone,2.29
+2027-09-26,smartphone,2.28
+2027-10-03,smartphone,2.27
+2027-10-10,smartphone,2.25
+2027-10-17,smartphone,2.24
+2027-10-24,smartphone,2.23
+2027-10-31,smartphone,2.22
+2027-11-07,smartphone,2.21
+2027-11-14,smartphone,2.2
+2027-11-21,smartphone,2.19
+2027-11-28,smartphone,2.18
+2027-12-05,smartphone,2.16
+2027-12-12,smartphone,2.15
+2027-12-19,smartphone,2.14
+2027-12-26,smartphone,2.13
+2027-01-03,laptop,46.89
+2027-01-10,laptop,47.02
+2027-01-17,laptop,47.15
+2027-01-24,laptop,47.29
+2027-01-31,laptop,47.42
+2027-02-07,laptop,47.56
+2027-02-14,laptop,47.69
+2027-02-21,laptop,47.83
+2027-02-28,laptop,47.96
+2027-03-07,laptop,48.1
+2027-03-14,laptop,48.23
+2027-03-21,laptop,48.37
+2027-03-28,laptop,48.5
+2027-04-04,laptop,48.63
+2027-04-11,laptop,48.77
+2027-04-18,laptop,48.9
+2027-04-25,laptop,49.04
+2027-05-02,laptop,49.17
+2027-05-09,laptop,49.31
+2027-05-16,laptop,49.44
+2027-05-23,laptop,49.58
+2027-05-30,laptop,49.71
+2027-06-06,laptop,49.85
+2027-06-13,laptop,49.98
+2027-06-20,laptop,50.11
+2027-06-27,laptop,50.25
+2027-07-04,laptop,50.38
+2027-07-11,laptop,50.52
+2027-07-18,laptop,50.65
+2027-07-25,laptop,50.79
+2027-08-01,laptop,50.92
+2027-08-08,laptop,51.06
+2027-08-15,laptop,51.19
+2027-08-22,laptop,51.33
+2027-08-29,laptop,51.46
+2027-09-05,laptop,51.59
+2027-09-12,laptop,51.73
+2027-09-19,laptop,51.86
+2027-09-26,laptop,52.0
+2027-10-03,laptop,52.13
+2027-10-10,laptop,52.27
+2027-10-17,laptop,52.4
+2027-10-24,laptop,52.54
+2027-10-31,laptop,52.67
+2027-11-07,laptop,52.81
+2027-11-14,laptop,52.94
+2027-11-21,laptop,53.07
+2027-11-28,laptop,53.21
+2027-12-05,laptop,53.34
+2027-12-12,laptop,53.48
+2027-12-19,laptop,53.61
+2027-12-26,laptop,53.75
+2027-01-03,headphones,4.92
+2027-01-10,headphones,4.93
+2027-01-17,headphones,4.93
+2027-01-24,headphones,4.94
+2027-01-31,headphones,4.94
+2027-02-07,headphones,4.95
+2027-02-14,headphones,4.95
+2027-02-21,headphones,4.96
+2027-02-28,headphones,4.97
+2027-03-07,headphones,4.97
+2027-03-14,headphones,4.98
+2027-03-21,headphones,4.98
+2027-03-28,headphones,4.99
+2027-04-04,headphones,5.0
+2027-04-11,headphones,5.0
+2027-04-18,headphones,5.01
+2027-04-25,headphones,5.01
+2027-05-02,headphones,5.02
+2027-05-09,headphones,5.02
+2027-05-16,headphones,5.03
+2027-05-23,headphones,5.04
+2027-05-30,headphones,5.04
+2027-06-06,headphones,5.05
+2027-06-13,headphones,5.05
+2027-06-20,headphones,5.06
+2027-06-27,headphones,5.07
+2027-07-04,headphones,5.07
+2027-07-11,headphones,5.08
+2027-07-18,headphones,5.08
+2027-07-25,headphones,5.09
+2027-08-01,headphones,5.09
+2027-08-08,headphones,5.1
+2027-08-15,headphones,5.11
+2027-08-22,headphones,5.11
+2027-08-29,headphones,5.12
+2027-09-05,headphones,5.12
+2027-09-12,headphones,5.13
+2027-09-19,headphones,5.14
+2027-09-26,headphones,5.14
+2027-10-03,headphones,5.15
+2027-10-10,headphones,5.15
+2027-10-17,headphones,5.16
+2027-10-24,headphones,5.16
+2027-10-31,headphones,5.17
+2027-11-07,headphones,5.18
+2027-11-14,headphones,5.18
+2027-11-21,headphones,5.19
+2027-11-28,headphones,5.19
+2027-12-05,headphones,5.2
+2027-12-12,headphones,5.21
+2027-12-19,headphones,5.21
+2027-12-26,headphones,5.22
+2027-01-03,tablet,85.65
+2027-01-10,tablet,85.54
+2027-01-17,tablet,85.43
+2027-01-24,tablet,85.31
+2027-01-31,tablet,85.2
+2027-02-07,tablet,85.09
+2027-02-14,tablet,84.97
+2027-02-21,tablet,84.86
+2027-02-28,tablet,84.75
+2027-03-07,tablet,84.63
+2027-03-14,tablet,84.52
+2027-03-21,tablet,84.4
+2027-03-28,tablet,84.29
+2027-04-04,tablet,84.18
+2027-04-11,tablet,84.06
+2027-04-18,tablet,83.95
+2027-04-25,tablet,83.84
+2027-05-02,tablet,83.72
+2027-05-09,tablet,83.61
+2027-05-16,tablet,83.5
+2027-05-23,tablet,83.38
+2027-05-30,tablet,83.27
+2027-06-06,tablet,83.16
+2027-06-13,tablet,83.04
+2027-06-20,tablet,82.93
+2027-06-27,tablet,82.81
+2027-07-04,tablet,82.7
+2027-07-11,tablet,82.59
+2027-07-18,tablet,82.47
+2027-07-25,tablet,82.36
+2027-08-01,tablet,82.25
+2027-08-08,tablet,82.13
+2027-08-15,tablet,82.02
+2027-08-22,tablet,81.91
+2027-08-29,tablet,81.79
+2027-09-05,tablet,81.68
+2027-09-12,tablet,81.56
+2027-09-19,tablet,81.45
+2027-09-26,tablet,81.34
+2027-10-03,tablet,81.22
+2027-10-10,tablet,81.11
+2027-10-17,tablet,81.0
+2027-10-24,tablet,80.88
+2027-10-31,tablet,80.77
+2027-11-07,tablet,80.66
+2027-11-14,tablet,80.54
+2027-11-21,tablet,80.43
+2027-11-28,tablet,80.32
+2027-12-05,tablet,80.2
+2027-12-12,tablet,80.09
+2027-12-19,tablet,79.97
+2027-12-26,tablet,79.86
+2027-01-03,smartwatch,1.81
+2027-01-10,smartwatch,1.81
+2027-01-17,smartwatch,1.8
+2027-01-24,smartwatch,1.79
+2027-01-31,smartwatch,1.78
+2027-02-07,smartwatch,1.78
+2027-02-14,smartwatch,1.77
+2027-02-21,smartwatch,1.76
+2027-02-28,smartwatch,1.75
+2027-03-07,smartwatch,1.75
+2027-03-14,smartwatch,1.74
+2027-03-21,smartwatch,1.73
+2027-03-28,smartwatch,1.72
+2027-04-04,smartwatch,1.72
+2027-04-11,smartwatch,1.71
+2027-04-18,smartwatch,1.7
+2027-04-25,smartwatch,1.7
+2027-05-02,smartwatch,1.69
+2027-05-09,smartwatch,1.68
+2027-05-16,smartwatch,1.67
+2027-05-23,smartwatch,1.67
+2027-05-30,smartwatch,1.66
+2027-06-06,smartwatch,1.65
+2027-06-13,smartwatch,1.64
+2027-06-20,smartwatch,1.64
+2027-06-27,smartwatch,1.63
+2027-07-04,smartwatch,1.62
+2027-07-11,smartwatch,1.61
+2027-07-18,smartwatch,1.61
+2027-07-25,smartwatch,1.6
+2027-08-01,smartwatch,1.59
+2027-08-08,smartwatch,1.58
+2027-08-15,smartwatch,1.58
+2027-08-22,smartwatch,1.57
+2027-08-29,smartwatch,1.56
+2027-09-05,smartwatch,1.55
+2027-09-12,smartwatch,1.55
+2027-09-19,smartwatch,1.54
+2027-09-26,smartwatch,1.53
+2027-10-03,smartwatch,1.52
+2027-10-10,smartwatch,1.52
+2027-10-17,smartwatch,1.51
+2027-10-24,smartwatch,1.5
+2027-10-31,smartwatch,1.49
+2027-11-07,smartwatch,1.49
+2027-11-14,smartwatch,1.48
+2027-11-21,smartwatch,1.47
+2027-11-28,smartwatch,1.46
+2027-12-05,smartwatch,1.46
+2027-12-12,smartwatch,1.45
+2027-12-19,smartwatch,1.44
+2027-12-26,smartwatch,1.44
+2027-01-03,television,2.81
+2027-01-10,television,2.79
+2027-01-17,television,2.78
+2027-01-24,television,2.76
+2027-01-31,television,2.75
+2027-02-07,television,2.74
+2027-02-14,television,2.72
+2027-02-21,television,2.71
+2027-02-28,television,2.7
+2027-03-07,television,2.68
+2027-03-14,television,2.67
+2027-03-21,television,2.65
+2027-03-28,television,2.64
+2027-04-04,television,2.63
+2027-04-11,television,2.61
+2027-04-18,television,2.6
+2027-04-25,television,2.58
+2027-05-02,television,2.57
+2027-05-09,television,2.56
+2027-05-16,television,2.54
+2027-05-23,television,2.53
+2027-05-30,television,2.52
+2027-06-06,television,2.5
+2027-06-13,television,2.49
+2027-06-20,television,2.47
+2027-06-27,television,2.46
+2027-07-04,television,2.45
+2027-07-11,television,2.43
+2027-07-18,television,2.42
+2027-07-25,television,2.41
+2027-08-01,television,2.39
+2027-08-08,television,2.38
+2027-08-15,television,2.36
+2027-08-22,television,2.35
+2027-08-29,television,2.34
+2027-09-05,television,2.32
+2027-09-12,television,2.31
+2027-09-19,television,2.3
+2027-09-26,television,2.28
+2027-10-03,television,2.27
+2027-10-10,television,2.25
+2027-10-17,television,2.24
+2027-10-24,television,2.23
+2027-10-31,television,2.21
+2027-11-07,television,2.2
+2027-11-14,television,2.18
+2027-11-21,television,2.17
+2027-11-28,television,2.16
+2027-12-05,television,2.14
+2027-12-12,television,2.13
+2027-12-19,television,2.12
+2027-12-26,television,2.1
+2027-01-03,camera,90.63
+2027-01-10,camera,90.81
+2027-01-17,camera,90.99
+2027-01-24,camera,91.17
+2027-01-31,camera,91.35
+2027-02-07,camera,91.53
+2027-02-14,camera,91.71
+2027-02-21,camera,91.89
+2027-02-28,camera,92.07
+2027-03-07,camera,92.25
+2027-03-14,camera,92.43
+2027-03-21,camera,92.61
+2027-03-28,camera,92.79
+2027-04-04,camera,92.97
+2027-04-11,camera,93.16
+2027-04-18,camera,93.34
+2027-04-25,camera,93.52
+2027-05-02,camera,93.7
+2027-05-09,camera,93.88
+2027-05-16,camera,94.06
+2027-05-23,camera,94.24
+2027-05-30,camera,94.42
+2027-06-06,camera,94.6
+2027-06-13,camera,94.78
+2027-06-20,camera,94.96
+2027-06-27,camera,95.14
+2027-07-04,camera,95.32
+2027-07-11,camera,95.5
+2027-07-18,camera,95.68
+2027-07-25,camera,95.86
+2027-08-01,camera,96.04
+2027-08-08,camera,96.22
+2027-08-15,camera,96.4
+2027-08-22,camera,96.58
+2027-08-29,camera,96.76
+2027-09-05,camera,96.94
+2027-09-12,camera,97.12
+2027-09-19,camera,97.31
+2027-09-26,camera,97.49
+2027-10-03,camera,97.67
+2027-10-10,camera,97.85
+2027-10-17,camera,98.03
+2027-10-24,camera,98.21
+2027-10-31,camera,98.39
+2027-11-07,camera,98.57
+2027-11-14,camera,98.75
+2027-11-21,camera,98.93
+2027-11-28,camera,99.11
+2027-12-05,camera,99.29
+2027-12-12,camera,99.47
+2027-12-19,camera,99.65
+2027-12-26,camera,99.83
+2027-01-03,saree,82.84
+2027-01-10,saree,82.94
+2027-01-17,saree,83.04
+2027-01-24,saree,83.14
+2027-01-31,saree,83.23
+2027-02-07,saree,83.33
+2027-02-14,saree,83.43
+2027-02-21,saree,83.53
+2027-02-28,saree,83.63
+2027-03-07,saree,83.72
+2027-03-14,saree,83.82
+2027-03-21,saree,83.92
+2027-03-28,saree,84.02
+2027-04-04,saree,84.12
+2027-04-11,saree,84.21
+2027-04-18,saree,84.31
+2027-04-25,saree,84.41
+2027-05-02,saree,84.51
+2027-05-09,saree,84.61
+2027-05-16,saree,84.7
+2027-05-23,saree,84.8
+2027-05-30,saree,84.9
+2027-06-06,saree,85.0
+2027-06-13,saree,85.1
+2027-06-20,saree,85.19
+2027-06-27,saree,85.29
+2027-07-04,saree,85.39
+2027-07-11,saree,85.49
+2027-07-18,saree,85.58
+2027-07-25,saree,85.68
+2027-08-01,saree,85.78
+2027-08-08,saree,85.88
+2027-08-15,saree,85.98
+2027-08-22,saree,86.07
+2027-08-29,saree,86.17
+2027-09-05,saree,86.27
+2027-09-12,saree,86.37
+2027-09-19,saree,86.47
+2027-09-26,saree,86.56
+2027-10-03,saree,86.66
+2027-10-10,saree,86.76
+2027-10-17,saree,86.86
+2027-10-24,saree,86.96
+2027-10-31,saree,87.05
+2027-11-07,saree,87.15
+2027-11-14,saree,87.25
+2027-11-21,saree,87.35
+2027-11-28,saree,87.45
+2027-12-05,saree,87.54
+2027-12-12,saree,87.64
+2027-12-19,saree,87.74
+2027-12-26,saree,87.84
+2027-01-03,kurti,18.51
+2027-01-10,kurti,18.51
+2027-01-17,kurti,18.5
+2027-01-24,kurti,18.49
+2027-01-31,kurti,18.49
+2027-02-07,kurti,18.48
+2027-02-14,kurti,18.47
+2027-02-21,kurti,18.47
+2027-02-28,kurti,18.46
+2027-03-07,kurti,18.46
+2027-03-14,kurti,18.45
+2027-03-21,kurti,18.44
+2027-03-28,kurti,18.44
+2027-04-04,kurti,18.43
+2027-04-11,kurti,18.42
+2027-04-18,kurti,18.42
+2027-04-25,kurti,18.41
+2027-05-02,kurti,18.41
+2027-05-09,kurti,18.4
+2027-05-16,kurti,18.39
+2027-05-23,kurti,18.39
+2027-05-30,kurti,18.38
+2027-06-06,kurti,18.37
+2027-06-13,kurti,18.37
+2027-06-20,kurti,18.36
+2027-06-27,kurti,18.35
+2027-07-04,kurti,18.35
+2027-07-11,kurti,18.34
+2027-07-18,kurti,18.34
+2027-07-25,kurti,18.33
+2027-08-01,kurti,18.32
+2027-08-08,kurti,18.32
+2027-08-15,kurti,18.31
+2027-08-22,kurti,18.3
+2027-08-29,kurti,18.3
+2027-09-05,kurti,18.29
+2027-09-12,kurti,18.29
+2027-09-19,kurti,18.28
+2027-09-26,kurti,18.27
+2027-10-03,kurti,18.27
+2027-10-10,kurti,18.26
+2027-10-17,kurti,18.25
+2027-10-24,kurti,18.25
+2027-10-31,kurti,18.24
+2027-11-07,kurti,18.24
+2027-11-14,kurti,18.23
+2027-11-21,kurti,18.22
+2027-11-28,kurti,18.22
+2027-12-05,kurti,18.21
+2027-12-12,kurti,18.2
+2027-12-19,kurti,18.2
+2027-12-26,kurti,18.19
+2027-01-03,mens clothing,0.0
+2027-01-10,mens clothing,0.0
+2027-01-17,mens clothing,0.0
+2027-01-24,mens clothing,0.0
+2027-01-31,mens clothing,0.0
+2027-02-07,mens clothing,0.0
+2027-02-14,mens clothing,0.0
+2027-02-21,mens clothing,0.0
+2027-02-28,mens clothing,0.0
+2027-03-07,mens clothing,0.0
+2027-03-14,mens clothing,0.0
+2027-03-21,mens clothing,0.0
+2027-03-28,mens clothing,0.0
+2027-04-04,mens clothing,0.0
+2027-04-11,mens clothing,0.0
+2027-04-18,mens clothing,0.0
+2027-04-25,mens clothing,0.0
+2027-05-02,mens clothing,0.0
+2027-05-09,mens clothing,0.0
+2027-05-16,mens clothing,0.0
+2027-05-23,mens clothing,0.0
+2027-05-30,mens clothing,0.0
+2027-06-06,mens clothing,0.0
+2027-06-13,mens clothing,0.0
+2027-06-20,mens clothing,0.0
+2027-06-27,mens clothing,0.0
+2027-07-04,mens clothing,0.0
+2027-07-11,mens clothing,0.0
+2027-07-18,mens clothing,0.0
+2027-07-25,mens clothing,0.0
+2027-08-01,mens clothing,0.0
+2027-08-08,mens clothing,0.0
+2027-08-15,mens clothing,0.0
+2027-08-22,mens clothing,0.0
+2027-08-29,mens clothing,0.0
+2027-09-05,mens clothing,0.0
+2027-09-12,mens clothing,0.0
+2027-09-19,mens clothing,0.0
+2027-09-26,mens clothing,0.0
+2027-10-03,mens clothing,0.0
+2027-10-10,mens clothing,0.0
+2027-10-17,mens clothing,0.0
+2027-10-24,mens clothing,0.0
+2027-10-31,mens clothing,0.0
+2027-11-07,mens clothing,0.0
+2027-11-14,mens clothing,0.0
+2027-11-21,mens clothing,0.0
+2027-11-28,mens clothing,0.0
+2027-12-05,mens clothing,0.0
+2027-12-12,mens clothing,0.0
+2027-12-19,mens clothing,0.0
+2027-12-26,mens clothing,0.0
+2027-01-03,womens clothing,0.0
+2027-01-10,womens clothing,0.0
+2027-01-17,womens clothing,0.0
+2027-01-24,womens clothing,0.0
+2027-01-31,womens clothing,0.0
+2027-02-07,womens clothing,0.0
+2027-02-14,womens clothing,0.0
+2027-02-21,womens clothing,0.0
+2027-02-28,womens clothing,0.0
+2027-03-07,womens clothing,0.0
+2027-03-14,womens clothing,0.0
+2027-03-21,womens clothing,0.0
+2027-03-28,womens clothing,0.0
+2027-04-04,womens clothing,0.0
+2027-04-11,womens clothing,0.0
+2027-04-18,womens clothing,0.0
+2027-04-25,womens clothing,0.0
+2027-05-02,womens clothing,0.0
+2027-05-09,womens clothing,0.0
+2027-05-16,womens clothing,0.0
+2027-05-23,womens clothing,0.0
+2027-05-30,womens clothing,0.0
+2027-06-06,womens clothing,0.0
+2027-06-13,womens clothing,0.0
+2027-06-20,womens clothing,0.0
+2027-06-27,womens clothing,0.0
+2027-07-04,womens clothing,0.0
+2027-07-11,womens clothing,0.0
+2027-07-18,womens clothing,0.0
+2027-07-25,womens clothing,0.0
+2027-08-01,womens clothing,0.0
+2027-08-08,womens clothing,0.0
+2027-08-15,womens clothing,0.0
+2027-08-22,womens clothing,0.0
+2027-08-29,womens clothing,0.0
+2027-09-05,womens clothing,0.0
+2027-09-12,womens clothing,0.0
+2027-09-19,womens clothing,0.0
+2027-09-26,womens clothing,0.0
+2027-10-03,womens clothing,0.0
+2027-10-10,womens clothing,0.0
+2027-10-17,womens clothing,0.0
+2027-10-24,womens clothing,0.0
+2027-10-31,womens clothing,0.0
+2027-11-07,womens clothing,0.0
+2027-11-14,womens clothing,0.0
+2027-11-21,womens clothing,0.0
+2027-11-28,womens clothing,0.0
+2027-12-05,womens clothing,0.0
+2027-12-12,womens clothing,0.0
+2027-12-19,womens clothing,0.0
+2027-12-26,womens clothing,0.0
+2027-01-03,t shirt,53.46
+2027-01-10,t shirt,53.39
+2027-01-17,t shirt,53.32
+2027-01-24,t shirt,53.25
+2027-01-31,t shirt,53.19
+2027-02-07,t shirt,53.12
+2027-02-14,t shirt,53.05
+2027-02-21,t shirt,52.98
+2027-02-28,t shirt,52.91
+2027-03-07,t shirt,52.84
+2027-03-14,t shirt,52.77
+2027-03-21,t shirt,52.7
+2027-03-28,t shirt,52.63
+2027-04-04,t shirt,52.56
+2027-04-11,t shirt,52.49
+2027-04-18,t shirt,52.42
+2027-04-25,t shirt,52.35
+2027-05-02,t shirt,52.28
+2027-05-09,t shirt,52.21
+2027-05-16,t shirt,52.14
+2027-05-23,t shirt,52.08
+2027-05-30,t shirt,52.01
+2027-06-06,t shirt,51.94
+2027-06-13,t shirt,51.87
+2027-06-20,t shirt,51.8
+2027-06-27,t shirt,51.73
+2027-07-04,t shirt,51.66
+2027-07-11,t shirt,51.59
+2027-07-18,t shirt,51.52
+2027-07-25,t shirt,51.45
+2027-08-01,t shirt,51.38
+2027-08-08,t shirt,51.31
+2027-08-15,t shirt,51.24
+2027-08-22,t shirt,51.17
+2027-08-29,t shirt,51.1
+2027-09-05,t shirt,51.03
+2027-09-12,t shirt,50.97
+2027-09-19,t shirt,50.9
+2027-09-26,t shirt,50.83
+2027-10-03,t shirt,50.76
+2027-10-10,t shirt,50.69
+2027-10-17,t shirt,50.62
+2027-10-24,t shirt,50.55
+2027-10-31,t shirt,50.48
+2027-11-07,t shirt,50.41
+2027-11-14,t shirt,50.34
+2027-11-21,t shirt,50.27
+2027-11-28,t shirt,50.2
+2027-12-05,t shirt,50.13
+2027-12-12,t shirt,50.06
+2027-12-19,t shirt,49.99
+2027-12-26,t shirt,49.92
+2027-01-03,jeans,87.98
+2027-01-10,jeans,88.22
+2027-01-17,jeans,88.45
+2027-01-24,jeans,88.68
+2027-01-31,jeans,88.92
+2027-02-07,jeans,89.15
+2027-02-14,jeans,89.39
+2027-02-21,jeans,89.62
+2027-02-28,jeans,89.85
+2027-03-07,jeans,90.09
+2027-03-14,jeans,90.32
+2027-03-21,jeans,90.55
+2027-03-28,jeans,90.79
+2027-04-04,jeans,91.02
+2027-04-11,jeans,91.26
+2027-04-18,jeans,91.49
+2027-04-25,jeans,91.72
+2027-05-02,jeans,91.96
+2027-05-09,jeans,92.19
+2027-05-16,jeans,92.42
+2027-05-23,jeans,92.66
+2027-05-30,jeans,92.89
+2027-06-06,jeans,93.13
+2027-06-13,jeans,93.36
+2027-06-20,jeans,93.59
+2027-06-27,jeans,93.83
+2027-07-04,jeans,94.06
+2027-07-11,jeans,94.29
+2027-07-18,jeans,94.53
+2027-07-25,jeans,94.76
+2027-08-01,jeans,95.0
+2027-08-08,jeans,95.23
+2027-08-15,jeans,95.46
+2027-08-22,jeans,95.7
+2027-08-29,jeans,95.93
+2027-09-05,jeans,96.16
+2027-09-12,jeans,96.4
+2027-09-19,jeans,96.63
+2027-09-26,jeans,96.87
+2027-10-03,jeans,97.1
+2027-10-10,jeans,97.33
+2027-10-17,jeans,97.57
+2027-10-24,jeans,97.8
+2027-10-31,jeans,98.03
+2027-11-07,jeans,98.27
+2027-11-14,jeans,98.5
+2027-11-21,jeans,98.73
+2027-11-28,jeans,98.97
+2027-12-05,jeans,99.2
+2027-12-12,jeans,99.44
+2027-12-19,jeans,99.67
+2027-12-26,jeans,99.9
+2027-01-03,running shoes,15.2
+2027-01-10,running shoes,15.24
+2027-01-17,running shoes,15.28
+2027-01-24,running shoes,15.32
+2027-01-31,running shoes,15.36
+2027-02-07,running shoes,15.4
+2027-02-14,running shoes,15.44
+2027-02-21,running shoes,15.48
+2027-02-28,running shoes,15.52
+2027-03-07,running shoes,15.57
+2027-03-14,running shoes,15.61
+2027-03-21,running shoes,15.65
+2027-03-28,running shoes,15.69
+2027-04-04,running shoes,15.73
+2027-04-11,running shoes,15.77
+2027-04-18,running shoes,15.81
+2027-04-25,running shoes,15.85
+2027-05-02,running shoes,15.89
+2027-05-09,running shoes,15.93
+2027-05-16,running shoes,15.97
+2027-05-23,running shoes,16.01
+2027-05-30,running shoes,16.06
+2027-06-06,running shoes,16.1
+2027-06-13,running shoes,16.14
+2027-06-20,running shoes,16.18
+2027-06-27,running shoes,16.22
+2027-07-04,running shoes,16.26
+2027-07-11,running shoes,16.3
+2027-07-18,running shoes,16.34
+2027-07-25,running shoes,16.38
+2027-08-01,running shoes,16.42
+2027-08-08,running shoes,16.46
+2027-08-15,running shoes,16.51
+2027-08-22,running shoes,16.55
+2027-08-29,running shoes,16.59
+2027-09-05,running shoes,16.63
+2027-09-12,running shoes,16.67
+2027-09-19,running shoes,16.71
+2027-09-26,running shoes,16.75
+2027-10-03,running shoes,16.79
+2027-10-10,running shoes,16.83
+2027-10-17,running shoes,16.87
+2027-10-24,running shoes,16.91
+2027-10-31,running shoes,16.95
+2027-11-07,running shoes,17.0
+2027-11-14,running shoes,17.04
+2027-11-21,running shoes,17.08
+2027-11-28,running shoes,17.12
+2027-12-05,running shoes,17.16
+2027-12-12,running shoes,17.2
+2027-12-19,running shoes,17.24
+2027-12-26,running shoes,17.28
+2027-01-03,sneakers,26.85
+2027-01-10,sneakers,26.89
+2027-01-17,sneakers,26.92
+2027-01-24,sneakers,26.95
+2027-01-31,sneakers,26.99
+2027-02-07,sneakers,27.02
+2027-02-14,sneakers,27.06
+2027-02-21,sneakers,27.09
+2027-02-28,sneakers,27.13
+2027-03-07,sneakers,27.16
+2027-03-14,sneakers,27.2
+2027-03-21,sneakers,27.23
+2027-03-28,sneakers,27.26
+2027-04-04,sneakers,27.3
+2027-04-11,sneakers,27.33
+2027-04-18,sneakers,27.37
+2027-04-25,sneakers,27.4
+2027-05-02,sneakers,27.44
+2027-05-09,sneakers,27.47
+2027-05-16,sneakers,27.5
+2027-05-23,sneakers,27.54
+2027-05-30,sneakers,27.57
+2027-06-06,sneakers,27.61
+2027-06-13,sneakers,27.64
+2027-06-20,sneakers,27.68
+2027-06-27,sneakers,27.71
+2027-07-04,sneakers,27.74
+2027-07-11,sneakers,27.78
+2027-07-18,sneakers,27.81
+2027-07-25,sneakers,27.85
+2027-08-01,sneakers,27.88
+2027-08-08,sneakers,27.92
+2027-08-15,sneakers,27.95
+2027-08-22,sneakers,27.99
+2027-08-29,sneakers,28.02
+2027-09-05,sneakers,28.05
+2027-09-12,sneakers,28.09
+2027-09-19,sneakers,28.12
+2027-09-26,sneakers,28.16
+2027-10-03,sneakers,28.19
+2027-10-10,sneakers,28.23
+2027-10-17,sneakers,28.26
+2027-10-24,sneakers,28.29
+2027-10-31,sneakers,28.33
+2027-11-07,sneakers,28.36
+2027-11-14,sneakers,28.4
+2027-11-21,sneakers,28.43
+2027-11-28,sneakers,28.47
+2027-12-05,sneakers,28.5
+2027-12-12,sneakers,28.53
+2027-12-19,sneakers,28.57
+2027-12-26,sneakers,28.6
+2027-01-03,sandals,11.72
+2027-01-10,sandals,11.67
+2027-01-17,sandals,11.62
+2027-01-24,sandals,11.57
+2027-01-31,sandals,11.52
+2027-02-07,sandals,11.47
+2027-02-14,sandals,11.42
+2027-02-21,sandals,11.37
+2027-02-28,sandals,11.32
+2027-03-07,sandals,11.27
+2027-03-14,sandals,11.22
+2027-03-21,sandals,11.17
+2027-03-28,sandals,11.12
+2027-04-04,sandals,11.07
+2027-04-11,sandals,11.02
+2027-04-18,sandals,10.97
+2027-04-25,sandals,10.93
+2027-05-02,sandals,10.88
+2027-05-09,sandals,10.83
+2027-05-16,sandals,10.78
+2027-05-23,sandals,10.73
+2027-05-30,sandals,10.68
+2027-06-06,sandals,10.63
+2027-06-13,sandals,10.58
+2027-06-20,sandals,10.53
+2027-06-27,sandals,10.48
+2027-07-04,sandals,10.43
+2027-07-11,sandals,10.38
+2027-07-18,sandals,10.33
+2027-07-25,sandals,10.28
+2027-08-01,sandals,10.23
+2027-08-08,sandals,10.18
+2027-08-15,sandals,10.13
+2027-08-22,sandals,10.09
+2027-08-29,sandals,10.04
+2027-09-05,sandals,9.99
+2027-09-12,sandals,9.94
+2027-09-19,sandals,9.89
+2027-09-26,sandals,9.84
+2027-10-03,sandals,9.79
+2027-10-10,sandals,9.74
+2027-10-17,sandals,9.69
+2027-10-24,sandals,9.64
+2027-10-31,sandals,9.59
+2027-11-07,sandals,9.54
+2027-11-14,sandals,9.49
+2027-11-21,sandals,9.44
+2027-11-28,sandals,9.39
+2027-12-05,sandals,9.34
+2027-12-12,sandals,9.3
+2027-12-19,sandals,9.25
+2027-12-26,sandals,9.2
+2027-01-03,handbags,4.04
+2027-01-10,handbags,4.04
+2027-01-17,handbags,4.03
+2027-01-24,handbags,4.02
+2027-01-31,handbags,4.01
+2027-02-07,handbags,4.0
+2027-02-14,handbags,3.99
+2027-02-21,handbags,3.98
+2027-02-28,handbags,3.97
+2027-03-07,handbags,3.96
+2027-03-14,handbags,3.95
+2027-03-21,handbags,3.94
+2027-03-28,handbags,3.93
+2027-04-04,handbags,3.93
+2027-04-11,handbags,3.92
+2027-04-18,handbags,3.91
+2027-04-25,handbags,3.9
+2027-05-02,handbags,3.89
+2027-05-09,handbags,3.88
+2027-05-16,handbags,3.87
+2027-05-23,handbags,3.86
+2027-05-30,handbags,3.85
+2027-06-06,handbags,3.84
+2027-06-13,handbags,3.83
+2027-06-20,handbags,3.83
+2027-06-27,handbags,3.82
+2027-07-04,handbags,3.81
+2027-07-11,handbags,3.8
+2027-07-18,handbags,3.79
+2027-07-25,handbags,3.78
+2027-08-01,handbags,3.77
+2027-08-08,handbags,3.76
+2027-08-15,handbags,3.75
+2027-08-22,handbags,3.74
+2027-08-29,handbags,3.73
+2027-09-05,handbags,3.72
+2027-09-12,handbags,3.72
+2027-09-19,handbags,3.71
+2027-09-26,handbags,3.7
+2027-10-03,handbags,3.69
+2027-10-10,handbags,3.68
+2027-10-17,handbags,3.67
+2027-10-24,handbags,3.66
+2027-10-31,handbags,3.65
+2027-11-07,handbags,3.64
+2027-11-14,handbags,3.63
+2027-11-21,handbags,3.62
+2027-11-28,handbags,3.61
+2027-12-05,handbags,3.61
+2027-12-12,handbags,3.6
+2027-12-19,handbags,3.59
+2027-12-26,handbags,3.58
+2027-01-03,watches,68.26
+2027-01-10,watches,68.52
+2027-01-17,watches,68.78
+2027-01-24,watches,69.04
+2027-01-31,watches,69.29
+2027-02-07,watches,69.55
+2027-02-14,watches,69.81
+2027-02-21,watches,70.07
+2027-02-28,watches,70.32
+2027-03-07,watches,70.58
+2027-03-14,watches,70.84
+2027-03-21,watches,71.1
+2027-03-28,watches,71.35
+2027-04-04,watches,71.61
+2027-04-11,watches,71.87
+2027-04-18,watches,72.13
+2027-04-25,watches,72.38
+2027-05-02,watches,72.64
+2027-05-09,watches,72.9
+2027-05-16,watches,73.16
+2027-05-23,watches,73.41
+2027-05-30,watches,73.67
+2027-06-06,watches,73.93
+2027-06-13,watches,74.19
+2027-06-20,watches,74.44
+2027-06-27,watches,74.7
+2027-07-04,watches,74.96
+2027-07-11,watches,75.22
+2027-07-18,watches,75.47
+2027-07-25,watches,75.73
+2027-08-01,watches,75.99
+2027-08-08,watches,76.25
+2027-08-15,watches,76.5
+2027-08-22,watches,76.76
+2027-08-29,watches,77.02
+2027-09-05,watches,77.28
+2027-09-12,watches,77.53
+2027-09-19,watches,77.79
+2027-09-26,watches,78.05
+2027-10-03,watches,78.31
+2027-10-10,watches,78.56
+2027-10-17,watches,78.82
+2027-10-24,watches,79.08
+2027-10-31,watches,79.33
+2027-11-07,watches,79.59
+2027-11-14,watches,79.85
+2027-11-21,watches,80.11
+2027-11-28,watches,80.36
+2027-12-05,watches,80.62
+2027-12-12,watches,80.88
+2027-12-19,watches,81.14
+2027-12-26,watches,81.39
+2027-01-03,jewellery,68.76
+2027-01-10,jewellery,68.85
+2027-01-17,jewellery,68.93
+2027-01-24,jewellery,69.01
+2027-01-31,jewellery,69.09
+2027-02-07,jewellery,69.17
+2027-02-14,jewellery,69.26
+2027-02-21,jewellery,69.34
+2027-02-28,jewellery,69.42
+2027-03-07,jewellery,69.5
+2027-03-14,jewellery,69.59
+2027-03-21,jewellery,69.67
+2027-03-28,jewellery,69.75
+2027-04-04,jewellery,69.83
+2027-04-11,jewellery,69.92
+2027-04-18,jewellery,70.0
+2027-04-25,jewellery,70.08
+2027-05-02,jewellery,70.16
+2027-05-09,jewellery,70.24
+2027-05-16,jewellery,70.33
+2027-05-23,jewellery,70.41
+2027-05-30,jewellery,70.49
+2027-06-06,jewellery,70.57
+2027-06-13,jewellery,70.66
+2027-06-20,jewellery,70.74
+2027-06-27,jewellery,70.82
+2027-07-04,jewellery,70.9
+2027-07-11,jewellery,70.99
+2027-07-18,jewellery,71.07
+2027-07-25,jewellery,71.15
+2027-08-01,jewellery,71.23
+2027-08-08,jewellery,71.31
+2027-08-15,jewellery,71.4
+2027-08-22,jewellery,71.48
+2027-08-29,jewellery,71.56
+2027-09-05,jewellery,71.64
+2027-09-12,jewellery,71.73
+2027-09-19,jewellery,71.81
+2027-09-26,jewellery,71.89
+2027-10-03,jewellery,71.97
+2027-10-10,jewellery,72.05
+2027-10-17,jewellery,72.14
+2027-10-24,jewellery,72.22
+2027-10-31,jewellery,72.3
+2027-11-07,jewellery,72.38
+2027-11-14,jewellery,72.47
+2027-11-21,jewellery,72.55
+2027-11-28,jewellery,72.63
+2027-12-05,jewellery,72.71
+2027-12-12,jewellery,72.8
+2027-12-19,jewellery,72.88
+2027-12-26,jewellery,72.96
+2027-01-03,makeup,39.53
+2027-01-10,makeup,39.55
+2027-01-17,makeup,39.57
+2027-01-24,makeup,39.59
+2027-01-31,makeup,39.61
+2027-02-07,makeup,39.63
+2027-02-14,makeup,39.66
+2027-02-21,makeup,39.68
+2027-02-28,makeup,39.7
+2027-03-07,makeup,39.72
+2027-03-14,makeup,39.74
+2027-03-21,makeup,39.76
+2027-03-28,makeup,39.78
+2027-04-04,makeup,39.8
+2027-04-11,makeup,39.82
+2027-04-18,makeup,39.84
+2027-04-25,makeup,39.86
+2027-05-02,makeup,39.88
+2027-05-09,makeup,39.9
+2027-05-16,makeup,39.92
+2027-05-23,makeup,39.94
+2027-05-30,makeup,39.96
+2027-06-06,makeup,39.99
+2027-06-13,makeup,40.01
+2027-06-20,makeup,40.03
+2027-06-27,makeup,40.05
+2027-07-04,makeup,40.07
+2027-07-11,makeup,40.09
+2027-07-18,makeup,40.11
+2027-07-25,makeup,40.13
+2027-08-01,makeup,40.15
+2027-08-08,makeup,40.17
+2027-08-15,makeup,40.19
+2027-08-22,makeup,40.21
+2027-08-29,makeup,40.23
+2027-09-05,makeup,40.25
+2027-09-12,makeup,40.27
+2027-09-19,makeup,40.3
+2027-09-26,makeup,40.32
+2027-10-03,makeup,40.34
+2027-10-10,makeup,40.36
+2027-10-17,makeup,40.38
+2027-10-24,makeup,40.4
+2027-10-31,makeup,40.42
+2027-11-07,makeup,40.44
+2027-11-14,makeup,40.46
+2027-11-21,makeup,40.48
+2027-11-28,makeup,40.5
+2027-12-05,makeup,40.52
+2027-12-12,makeup,40.54
+2027-12-19,makeup,40.56
+2027-12-26,makeup,40.58
+2027-01-03,skincare,8.9
+2027-01-10,skincare,8.77
+2027-01-17,skincare,8.65
+2027-01-24,skincare,8.52
+2027-01-31,skincare,8.39
+2027-02-07,skincare,8.26
+2027-02-14,skincare,8.14
+2027-02-21,skincare,8.01
+2027-02-28,skincare,7.88
+2027-03-07,skincare,7.75
+2027-03-14,skincare,7.63
+2027-03-21,skincare,7.5
+2027-03-28,skincare,7.37
+2027-04-04,skincare,7.25
+2027-04-11,skincare,7.12
+2027-04-18,skincare,6.99
+2027-04-25,skincare,6.86
+2027-05-02,skincare,6.74
+2027-05-09,skincare,6.61
+2027-05-16,skincare,6.48
+2027-05-23,skincare,6.35
+2027-05-30,skincare,6.23
+2027-06-06,skincare,6.1
+2027-06-13,skincare,5.97
+2027-06-20,skincare,5.84
+2027-06-27,skincare,5.72
+2027-07-04,skincare,5.59
+2027-07-11,skincare,5.46
+2027-07-18,skincare,5.33
+2027-07-25,skincare,5.21
+2027-08-01,skincare,5.08
+2027-08-08,skincare,4.95
+2027-08-15,skincare,4.82
+2027-08-22,skincare,4.7
+2027-08-29,skincare,4.57
+2027-09-05,skincare,4.44
+2027-09-12,skincare,4.31
+2027-09-19,skincare,4.19
+2027-09-26,skincare,4.06
+2027-10-03,skincare,3.93
+2027-10-10,skincare,3.8
+2027-10-17,skincare,3.68
+2027-10-24,skincare,3.55
+2027-10-31,skincare,3.42
+2027-11-07,skincare,3.29
+2027-11-14,skincare,3.17
+2027-11-21,skincare,3.04
+2027-11-28,skincare,2.91
+2027-12-05,skincare,2.78
+2027-12-12,skincare,2.66
+2027-12-19,skincare,2.53
+2027-12-26,skincare,2.4
+2027-01-03,furniture,56.07
+2027-01-10,furniture,55.44
+2027-01-17,furniture,54.81
+2027-01-24,furniture,54.18
+2027-01-31,furniture,53.55
+2027-02-07,furniture,52.92
+2027-02-14,furniture,52.28
+2027-02-21,furniture,51.65
+2027-02-28,furniture,51.02
+2027-03-07,furniture,50.39
+2027-03-14,furniture,49.76
+2027-03-21,furniture,49.13
+2027-03-28,furniture,48.5
+2027-04-04,furniture,47.87
+2027-04-11,furniture,47.24
+2027-04-18,furniture,46.6
+2027-04-25,furniture,45.97
+2027-05-02,furniture,45.34
+2027-05-09,furniture,44.71
+2027-05-16,furniture,44.08
+2027-05-23,furniture,43.45
+2027-05-30,furniture,42.82
+2027-06-06,furniture,42.19
+2027-06-13,furniture,41.56
+2027-06-20,furniture,40.92
+2027-06-27,furniture,40.29
+2027-07-04,furniture,39.66
+2027-07-11,furniture,39.03
+2027-07-18,furniture,38.4
+2027-07-25,furniture,37.77
+2027-08-01,furniture,37.14
+2027-08-08,furniture,36.51
+2027-08-15,furniture,35.88
+2027-08-22,furniture,35.24
+2027-08-29,furniture,34.61
+2027-09-05,furniture,33.98
+2027-09-12,furniture,33.35
+2027-09-19,furniture,32.72
+2027-09-26,furniture,32.09
+2027-10-03,furniture,31.46
+2027-10-10,furniture,30.83
+2027-10-17,furniture,30.2
+2027-10-24,furniture,29.56
+2027-10-31,furniture,28.93
+2027-11-07,furniture,28.3
+2027-11-14,furniture,27.67
+2027-11-21,furniture,27.04
+2027-11-28,furniture,26.41
+2027-12-05,furniture,25.78
+2027-12-12,furniture,25.15
+2027-12-19,furniture,24.52
+2027-12-26,furniture,23.88
+2027-01-03,home decor,7.26
+2027-01-10,home decor,7.21
+2027-01-17,home decor,7.15
+2027-01-24,home decor,7.09
+2027-01-31,home decor,7.03
+2027-02-07,home decor,6.97
+2027-02-14,home decor,6.91
+2027-02-21,home decor,6.85
+2027-02-28,home decor,6.8
+2027-03-07,home decor,6.74
+2027-03-14,home decor,6.68
+2027-03-21,home decor,6.62
+2027-03-28,home decor,6.56
+2027-04-04,home decor,6.5
+2027-04-11,home decor,6.45
+2027-04-18,home decor,6.39
+2027-04-25,home decor,6.33
+2027-05-02,home decor,6.27
+2027-05-09,home decor,6.21
+2027-05-16,home decor,6.15
+2027-05-23,home decor,6.09
+2027-05-30,home decor,6.04
+2027-06-06,home decor,5.98
+2027-06-13,home decor,5.92
+2027-06-20,home decor,5.86
+2027-06-27,home decor,5.8
+2027-07-04,home decor,5.74
+2027-07-11,home decor,5.69
+2027-07-18,home decor,5.63
+2027-07-25,home decor,5.57
+2027-08-01,home decor,5.51
+2027-08-08,home decor,5.45
+2027-08-15,home decor,5.39
+2027-08-22,home decor,5.34
+2027-08-29,home decor,5.28
+2027-09-05,home decor,5.22
+2027-09-12,home decor,5.16
+2027-09-19,home decor,5.1
+2027-09-26,home decor,5.04
+2027-10-03,home decor,4.98
+2027-10-10,home decor,4.93
+2027-10-17,home decor,4.87
+2027-10-24,home decor,4.81
+2027-10-31,home decor,4.75
+2027-11-07,home decor,4.69
+2027-11-14,home decor,4.63
+2027-11-21,home decor,4.58
+2027-11-28,home decor,4.52
+2027-12-05,home decor,4.46
+2027-12-12,home decor,4.4
+2027-12-19,home decor,4.34
+2027-12-26,home decor,4.28
+2027-01-03,kitchen appliances,0.99
+2027-01-10,kitchen appliances,0.98
+2027-01-17,kitchen appliances,0.98
+2027-01-24,kitchen appliances,0.98
+2027-01-31,kitchen appliances,0.98
+2027-02-07,kitchen appliances,0.98
+2027-02-14,kitchen appliances,0.98
+2027-02-21,kitchen appliances,0.98
+2027-02-28,kitchen appliances,0.98
+2027-03-07,kitchen appliances,0.98
+2027-03-14,kitchen appliances,0.97
+2027-03-21,kitchen appliances,0.97
+2027-03-28,kitchen appliances,0.97
+2027-04-04,kitchen appliances,0.97
+2027-04-11,kitchen appliances,0.97
+2027-04-18,kitchen appliances,0.97
+2027-04-25,kitchen appliances,0.97
+2027-05-02,kitchen appliances,0.97
+2027-05-09,kitchen appliances,0.96
+2027-05-16,kitchen appliances,0.96
+2027-05-23,kitchen appliances,0.96
+2027-05-30,kitchen appliances,0.96
+2027-06-06,kitchen appliances,0.96
+2027-06-13,kitchen appliances,0.96
+2027-06-20,kitchen appliances,0.96
+2027-06-27,kitchen appliances,0.96
+2027-07-04,kitchen appliances,0.96
+2027-07-11,kitchen appliances,0.95
+2027-07-18,kitchen appliances,0.95
+2027-07-25,kitchen appliances,0.95
+2027-08-01,kitchen appliances,0.95
+2027-08-08,kitchen appliances,0.95
+2027-08-15,kitchen appliances,0.95
+2027-08-22,kitchen appliances,0.95
+2027-08-29,kitchen appliances,0.95
+2027-09-05,kitchen appliances,0.94
+2027-09-12,kitchen appliances,0.94
+2027-09-19,kitchen appliances,0.94
+2027-09-26,kitchen appliances,0.94
+2027-10-03,kitchen appliances,0.94
+2027-10-10,kitchen appliances,0.94
+2027-10-17,kitchen appliances,0.94
+2027-10-24,kitchen appliances,0.94
+2027-10-31,kitchen appliances,0.94
+2027-11-07,kitchen appliances,0.93
+2027-11-14,kitchen appliances,0.93
+2027-11-21,kitchen appliances,0.93
+2027-11-28,kitchen appliances,0.93
+2027-12-05,kitchen appliances,0.93
+2027-12-12,kitchen appliances,0.93
+2027-12-19,kitchen appliances,0.93
+2027-12-26,kitchen appliances,0.93
+2027-01-03,grocery,11.68
+2027-01-10,grocery,11.6
+2027-01-17,grocery,11.53
+2027-01-24,grocery,11.46
+2027-01-31,grocery,11.38
+2027-02-07,grocery,11.31
+2027-02-14,grocery,11.23
+2027-02-21,grocery,11.16
+2027-02-28,grocery,11.09
+2027-03-07,grocery,11.01
+2027-03-14,grocery,10.94
+2027-03-21,grocery,10.87
+2027-03-28,grocery,10.79
+2027-04-04,grocery,10.72
+2027-04-11,grocery,10.64
+2027-04-18,grocery,10.57
+2027-04-25,grocery,10.5
+2027-05-02,grocery,10.42
+2027-05-09,grocery,10.35
+2027-05-16,grocery,10.28
+2027-05-23,grocery,10.2
+2027-05-30,grocery,10.13
+2027-06-06,grocery,10.05
+2027-06-13,grocery,9.98
+2027-06-20,grocery,9.91
+2027-06-27,grocery,9.83
+2027-07-04,grocery,9.76
+2027-07-11,grocery,9.69
+2027-07-18,grocery,9.61
+2027-07-25,grocery,9.54
+2027-08-01,grocery,9.46
+2027-08-08,grocery,9.39
+2027-08-15,grocery,9.32
+2027-08-22,grocery,9.24
+2027-08-29,grocery,9.17
+2027-09-05,grocery,9.1
+2027-09-12,grocery,9.02
+2027-09-19,grocery,8.95
+2027-09-26,grocery,8.88
+2027-10-03,grocery,8.8
+2027-10-10,grocery,8.73
+2027-10-17,grocery,8.65
+2027-10-24,grocery,8.58
+2027-10-31,grocery,8.51
+2027-11-07,grocery,8.43
+2027-11-14,grocery,8.36
+2027-11-21,grocery,8.29
+2027-11-28,grocery,8.21
+2027-12-05,grocery,8.14
+2027-12-12,grocery,8.06
+2027-12-19,grocery,7.99
+2027-12-26,grocery,7.92
+2027-01-03,fitness equipment,0.0
+2027-01-10,fitness equipment,0.0
+2027-01-17,fitness equipment,0.0
+2027-01-24,fitness equipment,0.0
+2027-01-31,fitness equipment,0.0
+2027-02-07,fitness equipment,0.0
+2027-02-14,fitness equipment,0.0
+2027-02-21,fitness equipment,0.0
+2027-02-28,fitness equipment,0.0
+2027-03-07,fitness equipment,0.0
+2027-03-14,fitness equipment,0.0
+2027-03-21,fitness equipment,0.0
+2027-03-28,fitness equipment,0.0
+2027-04-04,fitness equipment,0.0
+2027-04-11,fitness equipment,0.0
+2027-04-18,fitness equipment,0.0
+2027-04-25,fitness equipment,0.0
+2027-05-02,fitness equipment,0.0
+2027-05-09,fitness equipment,0.0
+2027-05-16,fitness equipment,0.0
+2027-05-23,fitness equipment,0.0
+2027-05-30,fitness equipment,0.0
+2027-06-06,fitness equipment,0.0
+2027-06-13,fitness equipment,0.0
+2027-06-20,fitness equipment,0.0
+2027-06-27,fitness equipment,0.0
+2027-07-04,fitness equipment,0.0
+2027-07-11,fitness equipment,0.0
+2027-07-18,fitness equipment,0.0
+2027-07-25,fitness equipment,0.0
+2027-08-01,fitness equipment,0.0
+2027-08-08,fitness equipment,0.0
+2027-08-15,fitness equipment,0.0
+2027-08-22,fitness equipment,0.0
+2027-08-29,fitness equipment,0.0
+2027-09-05,fitness equipment,0.0
+2027-09-12,fitness equipment,0.0
+2027-09-19,fitness equipment,0.0
+2027-09-26,fitness equipment,0.0
+2027-10-03,fitness equipment,0.0
+2027-10-10,fitness equipment,0.0
+2027-10-17,fitness equipment,0.0
+2027-10-24,fitness equipment,0.0
+2027-10-31,fitness equipment,0.0
+2027-11-07,fitness equipment,0.0
+2027-11-14,fitness equipment,0.0
+2027-11-21,fitness equipment,0.0
+2027-11-28,fitness equipment,0.0
+2027-12-05,fitness equipment,0.0
+2027-12-12,fitness equipment,0.0
+2027-12-19,fitness equipment,0.0
+2027-12-26,fitness equipment,0.0
+2027-01-03,toys,18.42
+2027-01-10,toys,18.37
+2027-01-17,toys,18.32
+2027-01-24,toys,18.27
+2027-01-31,toys,18.22
+2027-02-07,toys,18.17
+2027-02-14,toys,18.12
+2027-02-21,toys,18.07
+2027-02-28,toys,18.02
+2027-03-07,toys,17.97
+2027-03-14,toys,17.92
+2027-03-21,toys,17.87
+2027-03-28,toys,17.82
+2027-04-04,toys,17.77
+2027-04-11,toys,17.72
+2027-04-18,toys,17.67
+2027-04-25,toys,17.62
+2027-05-02,toys,17.57
+2027-05-09,toys,17.52
+2027-05-16,toys,17.47
+2027-05-23,toys,17.42
+2027-05-30,toys,17.37
+2027-06-06,toys,17.32
+2027-06-13,toys,17.27
+2027-06-20,toys,17.22
+2027-06-27,toys,17.17
+2027-07-04,toys,17.12
+2027-07-11,toys,17.07
+2027-07-18,toys,17.02
+2027-07-25,toys,16.97
+2027-08-01,toys,16.92
+2027-08-08,toys,16.87
+2027-08-15,toys,16.82
+2027-08-22,toys,16.77
+2027-08-29,toys,16.72
+2027-09-05,toys,16.67
+2027-09-12,toys,16.62
+2027-09-19,toys,16.57
+2027-09-26,toys,16.52
+2027-10-03,toys,16.47
+2027-10-10,toys,16.42
+2027-10-17,toys,16.37
+2027-10-24,toys,16.32
+2027-10-31,toys,16.27
+2027-11-07,toys,16.22
+2027-11-14,toys,16.17
+2027-11-21,toys,16.12
+2027-11-28,toys,16.07
+2027-12-05,toys,16.02
+2027-12-12,toys,15.97
+2027-12-19,toys,15.92
+2027-12-26,toys,15.87
+2027-01-03,books,68.67
+2027-01-10,books,68.35
+2027-01-17,books,68.02
+2027-01-24,books,67.69
+2027-01-31,books,67.37
+2027-02-07,books,67.04
+2027-02-14,books,66.71
+2027-02-21,books,66.39
+2027-02-28,books,66.06
+2027-03-07,books,65.73
+2027-03-14,books,65.41
+2027-03-21,books,65.08
+2027-03-28,books,64.76
+2027-04-04,books,64.43
+2027-04-11,books,64.1
+2027-04-18,books,63.78
+2027-04-25,books,63.45
+2027-05-02,books,63.12
+2027-05-09,books,62.8
+2027-05-16,books,62.47
+2027-05-23,books,62.14
+2027-05-30,books,61.82
+2027-06-06,books,61.49
+2027-06-13,books,61.17
+2027-06-20,books,60.84
+2027-06-27,books,60.51
+2027-07-04,books,60.19
+2027-07-11,books,59.86
+2027-07-18,books,59.53
+2027-07-25,books,59.21
+2027-08-01,books,58.88
+2027-08-08,books,58.55
+2027-08-15,books,58.23
+2027-08-22,books,57.9
+2027-08-29,books,57.57
+2027-09-05,books,57.25
+2027-09-12,books,56.92
+2027-09-19,books,56.6
+2027-09-26,books,56.27
+2027-10-03,books,55.94
+2027-10-10,books,55.62
+2027-10-17,books,55.29
+2027-10-24,books,54.96
+2027-10-31,books,54.64
+2027-11-07,books,54.31
+2027-11-14,books,53.98
+2027-11-21,books,53.66
+2027-11-28,books,53.33
+2027-12-05,books,53.01
+2027-12-12,books,52.68
+2027-12-19,books,52.35
+2027-12-26,books,52.03
+2027-01-03,baby products,1.24
+2027-01-10,baby products,1.24
+2027-01-17,baby products,1.25
+2027-01-24,baby products,1.25
+2027-01-31,baby products,1.26
+2027-02-07,baby products,1.26
+2027-02-14,baby products,1.27
+2027-02-21,baby products,1.28
+2027-02-28,baby products,1.28
+2027-03-07,baby products,1.29
+2027-03-14,baby products,1.29
+2027-03-21,baby products,1.3
+2027-03-28,baby products,1.3
+2027-04-04,baby products,1.31
+2027-04-11,baby products,1.31
+2027-04-18,baby products,1.32
+2027-04-25,baby products,1.32
+2027-05-02,baby products,1.33
+2027-05-09,baby products,1.33
+2027-05-16,baby products,1.34
+2027-05-23,baby products,1.34
+2027-05-30,baby products,1.35
+2027-06-06,baby products,1.35
+2027-06-13,baby products,1.36
+2027-06-20,baby products,1.37
+2027-06-27,baby products,1.37
+2027-07-04,baby products,1.38
+2027-07-11,baby products,1.38
+2027-07-18,baby products,1.39
+2027-07-25,baby products,1.39
+2027-08-01,baby products,1.4
+2027-08-08,baby products,1.4
+2027-08-15,baby products,1.41
+2027-08-22,baby products,1.41
+2027-08-29,baby products,1.42
+2027-09-05,baby products,1.42
+2027-09-12,baby products,1.43
+2027-09-19,baby products,1.43
+2027-09-26,baby products,1.44
+2027-10-03,baby products,1.44
+2027-10-10,baby products,1.45
+2027-10-17,baby products,1.46
+2027-10-24,baby products,1.46
+2027-10-31,baby products,1.47
+2027-11-07,baby products,1.47
+2027-11-14,baby products,1.48
+2027-11-21,baby products,1.48
+2027-11-28,baby products,1.49
+2027-12-05,baby products,1.49
+2027-12-12,baby products,1.5
+2027-12-19,baby products,1.5
+2027-12-26,baby products,1.51
+2027-01-03,car accessories,3.34
+2027-01-10,car accessories,3.34
+2027-01-17,car accessories,3.33
+2027-01-24,car accessories,3.32
+2027-01-31,car accessories,3.31
+2027-02-07,car accessories,3.31
+2027-02-14,car accessories,3.3
+2027-02-21,car accessories,3.29
+2027-02-28,car accessories,3.29
+2027-03-07,car accessories,3.28
+2027-03-14,car accessories,3.27
+2027-03-21,car accessories,3.27
+2027-03-28,car accessories,3.26
+2027-04-04,car accessories,3.25
+2027-04-11,car accessories,3.24
+2027-04-18,car accessories,3.24
+2027-04-25,car accessories,3.23
+2027-05-02,car accessories,3.22
+2027-05-09,car accessories,3.22
+2027-05-16,car accessories,3.21
+2027-05-23,car accessories,3.2
+2027-05-30,car accessories,3.2
+2027-06-06,car accessories,3.19
+2027-06-13,car accessories,3.18
+2027-06-20,car accessories,3.17
+2027-06-27,car accessories,3.17
+2027-07-04,car accessories,3.16
+2027-07-11,car accessories,3.15
+2027-07-18,car accessories,3.15
+2027-07-25,car accessories,3.14
+2027-08-01,car accessories,3.13
+2027-08-08,car accessories,3.12
+2027-08-15,car accessories,3.12
+2027-08-22,car accessories,3.11
+2027-08-29,car accessories,3.1
+2027-09-05,car accessories,3.1
+2027-09-12,car accessories,3.09
+2027-09-19,car accessories,3.08
+2027-09-26,car accessories,3.08
+2027-10-03,car accessories,3.07
+2027-10-10,car accessories,3.06
+2027-10-17,car accessories,3.05
+2027-10-24,car accessories,3.05
+2027-10-31,car accessories,3.04
+2027-11-07,car accessories,3.03
+2027-11-14,car accessories,3.03
+2027-11-21,car accessories,3.02
+2027-11-28,car accessories,3.01
+2027-12-05,car accessories,3.0
+2027-12-12,car accessories,3.0
+2027-12-19,car accessories,2.99
+2027-12-26,car accessories,2.98

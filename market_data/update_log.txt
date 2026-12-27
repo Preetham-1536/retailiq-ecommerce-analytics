@@ -1,0 +1,18 @@
+Collecting: ['smartphone', 'laptop', 'headphones', 'tablet', 'smartwatch']
+Collecting: ['television', 'camera', 'saree', 'kurti', 'mens clothing']
+Collecting: ['womens clothing', 't shirt', 'jeans', 'running shoes', 'sneakers']
+Collecting: ['sandals', 'handbags', 'watches', 'jewellery', 'makeup']
+Collecting: ['skincare', 'furniture', 'home decor', 'kitchen appliances', 'grocery']
+Collecting: ['fitness equipment', 'toys', 'books', 'baby products', 'car accessories']
+
+Google Trends data updated successfully!
+Saved to: C:\Users\HP\Desktop\e-commerce\Ecommerce_Analytics\market_data\google_trends_2026.csv
+            smartphone  laptop  ...  baby products  car accessories
+date                            ...                                
+2026-11-29           2      42  ...              4                4
+2026-12-06           2      42  ...              2                4
+2026-12-13           2      40  ...              1                4
+2026-12-20           3      40  ...              1                4
+2026-12-27           3      41  ...              1                5
+
+[5 rows x 31 columns]
